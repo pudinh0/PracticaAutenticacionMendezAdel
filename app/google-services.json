@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677689198834",
+    "project_id": "ejemplologin-666f0",
+    "storage_bucket": "ejemplologin-666f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677689198834:android:faa6865638eff9bd63a86b",
+        "android_client_info": {
+          "package_name": "adel.mendez.practicaautenticacionmendezadel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtXU8Ia0ojGtT0OVm2iEML4PT5zV7dVeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,54 @@
+package adel.mendez.practicaautenticacionmendezadel
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import adel.mendez.practicaautenticacionmendezadel.ui.theme.PracticaAutenticacionMendezAdelTheme
+import android.util.Log
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.navigation.NavHostController
+import androidx.navigation.Navigation
+import androidx.navigation.compose.rememberNavController
+import com.google.firebase.auth.FirebaseAuth
+
+
+private lateinit var navHostController : NavHostController
+private lateinit var auth: FirebaseAuth
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            navHostController = rememberNavController()
+            PracticaAutenticacionMendezAdelTheme {
+                Surface (
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                ) {
+                    NavigationWrapper(navHostController, auth)
+                }
+            }
+        }
+    }
+    override fun onStart() {
+        super.onStart()
+        val currentUser = auth.currentUser
+        if (currentUser != null) {
+            //navegar a la home
+            Log.i("aris", "Estoy logado")
+
+            auth.signOut()
+        }
+        }
+}
+
+
