@@ -38,12 +38,11 @@ android {
 
 dependencies {
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
-    implementation(platform(libs.androidx.compose.bom))
-    implementation(platform(libs.firebase.bom))
-    implementation(libs.androidx.compose.runtime)
-    implementation(libs.firebase.crashlytics)
-    implementation(libs.firebase.auth)
     implementation("com.google.firebase:firebase-auth")
+    implementation(libs.firebase.firestore)
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.compose.runtime)
+    implementation(libs.coil)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
